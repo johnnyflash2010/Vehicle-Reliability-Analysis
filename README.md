@@ -6,6 +6,27 @@ This end-to-end data analytics project evaluates vehicle reliability using consu
 
 The project combines Oracle SQL data processing, statistical analysis, a custom weighted reliability scoring model, and Microsoft Excel dashboard visualizations to identify vehicle reliability patterns across manufacturers, models, and model years.
 
+## Dashboard Preview
+
+### Vehicle Reliability Overview
+
+![Dashboard Overview](dashboard_overview.png)
+
+### Top and Bottom 25 Vehicles
+
+![Vehicle Rankings](vehicle_rankings.png)
+
+### Reliability Scoring Methodology
+
+![Scoring Methodology](scoring_methodology.png)
+
+## Project Downloads
+
+- [Complete Excel Workbook](Vehicle_Reliability_Analysis_2006-2011.xlsx)
+- [Dashboard PDF Report](Vehicle_Reliability_Dashboard.pdf)
+- [Database Creation Script](create_nhtsa_tables.sql)
+- [SQL Analysis Queries](nhtsa_analysis.sql)
+
 ## Dataset Overview
 
 | Metric | Total |
